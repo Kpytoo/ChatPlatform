@@ -1,8 +1,12 @@
 export default function ChatTextBox(){
-    return(
+  function handleKeyDown(event: any){
+    if(event.key === "Enter") alert("Enter key pressed");  
+  }
+  
+  return(
     <>
-      <div className="flex-[0_0_auto] border-black border self-center m-5">
-        <input type="text" placeholder={"Message"} size={80} className="border-black border rounded-xl"/>
+      <div className="flex-[0_0_auto] self-center m-5">
+        <input type="text" placeholder={"Message"} size={100} className="border-black border rounded-xl" onKeyDown={handleKeyDown}/>
       </div> 
     </>
     );
