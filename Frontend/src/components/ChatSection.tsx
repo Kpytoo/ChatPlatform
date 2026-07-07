@@ -1,12 +1,12 @@
 import MessageDisplay from "./ChatComponents/MessageDisplay.tsx"
-import ChatForm from "./ChatComponents/ChatForm.tsx";
+import ChatTextBox from "./ChatComponents/ChatTextBox.tsx";
 
 export default function ChatSection(){
     return(
     <>
-      <div className="flex-[1_0_10rem] border-black border">
+      <div className="flex-[1_0_10rem] border-black border flex flex-col">
       <MessageDisplay />
-      <ChatForm />
+      <ChatTextBox />
       </div>
     </>
     );

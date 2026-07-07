@@ -1,7 +1,7 @@
 export default function MessageDisplay() {
     return(
     <>
-      <div className="border-black border">Message</div>
+      <div className="flex-[1_1_12rem] border-black border ">Chat</div>
     </>
     )
 };
