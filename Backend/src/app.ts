@@ -1,16 +1,21 @@
-import express, { type Express, type Request, type Response } from 'express'; 
-import path from 'path/win32';
+import express, { type Express, type Request, type Response } from 'express';
+import cors from "cors";
+
 
 const app: Express = express();
 const port: number = 3000;
 
+app.use(cors({
+    origin: ['http://localhost:5173']
+}));
+
 app.get('/', (req: Request, res: Response) => {
-    res.sendFile(path.resolve('../Frontend/index.html'));
+    res.send('Hello World!');
 });
 
-// app.post('/', (req: Request, res: Response) => {
-//     res.sendFile('../Frontend/index.html');
-// });
+app.get('/message', (req: Request, res: Response) => {
+    res.json({ message: "Hello from the backend!" });
+});
 
 app.listen(port, () => {
     console.log(`Example app listening on port ${port}`);
