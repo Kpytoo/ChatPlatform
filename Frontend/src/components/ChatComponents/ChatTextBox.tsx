@@ -1,20 +1,21 @@
 export default function ChatTextBox(){
   function handleKeyDown(event: React.KeyboardEvent<HTMLInputElement>){
-    if(event.key === "Enter")
+    if(event.key === "Enter"){
       alert("Enter key pressed");
       fetch("http://localhost:3000/message")
-      .then(response => {
+      .then((response) => {
         if (!response.ok) {
           throw new Error("Network response was not ok");
         }
         return response.json();
       })
-      .then(data => {
+      .then((data) => {
         alert(data.message);
       })
-      .catch(error => {
+      .catch((error) => {
         console.error("There was a problem with the fetch operation:", error);
       });
+    }
   }
   return(
     <>
