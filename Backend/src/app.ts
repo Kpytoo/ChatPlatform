@@ -1,7 +1,6 @@
 import express, { type Express, type Request, type Response } from 'express';
 import cors from "cors";
 
-
 const app: Express = express();
 const port: number = 3000;
 
