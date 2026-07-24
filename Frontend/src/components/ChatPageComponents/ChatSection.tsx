@@ -1,4 +1,4 @@
-import MessageDisplay from "./ChatComponents/MessageDisplay.tsx"
+import MessageDisplay from "./ChatComponents/MessageDisplay.tsx";
 import ChatTextBox from "./ChatComponents/ChatTextBox.tsx";
 
 export default function ChatSection(){
