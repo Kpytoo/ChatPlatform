@@ -1,5 +1,11 @@
+import Logo from "../components/LoginPageComponents/Logo";
+import LoginInformation from "../components/LoginPageComponents/LoginInformation";
+
 export default function LoginPage() {
     return (
-        <p>Login Page Placeholder</p>
+        <div>
+            <Logo />
+            <LoginInformation />
+        </div>
     );
 }
