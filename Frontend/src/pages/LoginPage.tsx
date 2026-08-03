@@ -1,11 +1,11 @@
 import Logo from "../components/LoginPageComponents/Logo";
-import LoginInformation from "../components/LoginPageComponents/LoginInformation";
+import LoginContainer from "../components/LoginPageComponents/LoginContainer";
 
 export default function LoginPage() {
     return (
-        <div>
+        <div className="flex justify-evenly items-center border-red-700 border h-screen">
             <Logo />
-            <LoginInformation />
+            <LoginContainer />
         </div>
     );
 }
