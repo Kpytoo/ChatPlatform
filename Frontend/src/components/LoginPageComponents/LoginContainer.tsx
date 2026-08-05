@@ -2,18 +2,19 @@ import { Link } from "react-router";
 
 export default function LoginContainer() {
     return (
-        <div className="border p-5">
-            <h1>Login</h1>
-            <div className="border p-20">
-                <p>Email</p>
-                <p>Password</p>
+        <div className="flex-[0_0_auto] flex flex-col">
+            <h1 className="self-center">Login</h1>
+            <form className="flex flex-col justify-evenly border size-65">
+                <label>Email</label>
+                <input type="email" className="border"/>
+                <label>Password</label>
+                <input type="password" className="border"/>
                 <button>Submit</button>
-            </div>
+            </form>
             <p>New here?</p>
             <Link to="/signup" className="text-blue-600 underline">
             Sign up
             </Link>
-
         </div>
     );
 }
