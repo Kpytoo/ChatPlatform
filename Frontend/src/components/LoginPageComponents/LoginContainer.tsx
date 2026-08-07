@@ -4,7 +4,7 @@ export default function LoginContainer() {
     return (
         <div className="flex-[0_0_auto] flex flex-col">
             <h1 className="self-center">Login</h1>
-            <form className="flex flex-col justify-evenly border size-65">
+            <form className="flex flex-col justify-evenly border size-85">
                 <label>Email</label>
                 <input type="email" className="border"/>
                 <label>Password</label>
