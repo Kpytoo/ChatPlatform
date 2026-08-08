@@ -1,5 +1,5 @@
-import Logo from "../components/LoginPageComponents/Logo";
-import LoginContainer from "../components/LoginPageComponents/LoginContainer";
+import Logo from "../components/LoginSignupPageComponents/Logo";
+import LoginContainer from "../components/LoginSignupPageComponents/LoginContainer";
 
 export default function LoginPage() {
     return (
