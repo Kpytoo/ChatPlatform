@@ -8,10 +8,6 @@ app.use(cors({
     origin: ['http://localhost:5173']
 }));
 
-app.get('/', (req: Request, res: Response) => {
-    res.send('Hello World!');
-});
-
 app.get('/message', (req: Request, res: Response) => {
     res.json({ message: "Hello from the backend!" });
 });

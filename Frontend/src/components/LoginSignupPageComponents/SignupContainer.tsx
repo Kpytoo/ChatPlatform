@@ -11,7 +11,7 @@ export default function SignupContainer() {
                 <input type="password" className="border"/></label>
                 <label className="flex flex-col">Confirm Password
                 <input type="password" className="border"/></label>
-                <button>Submit</button>
+                <button className="border">Submit</button>
             </form>
             <p>Already have an account?</p>
             <Link to="/login" className="text-blue-600 underline">
